@@ -1,0 +1,18 @@
+An Idea that is similar to 'Escape the Room'
+
+* things Intigrated with the Sound Board:
+* Zombie sounds
+* Torch sounds
+* Ominous dark sounds
+
+Escape the Tomb:
+
+1. Goal of the game is to escape the room as fast as possible
+2. There will be 5 tombs to go through
+3. Each tomb has different ways to escape
+   * A. First Tomb has a locked door. You must look around to find the key to get out
+   * B. Second Tomb has stairs on the other side of a ditch. You must find a way across. (with planks, rope.)
+   * C. Third Tomb has a Zombie blocking the tunnel. You need find a way to kill it or go around it, talk to it.
+   * D. Fourth Tomb there is a puzzle that will move the boulder when it's solved. 
+   * E. Fifth Tomb there will be a hole in the ceiling that shows light. Find a way to go up, (find a ladder, elevator, ally's, rope.
+4. You may find extra items along the way that may help. (moldy potato, Rope, torches, sword.)
