@@ -1,5 +1,7 @@
 **First 3 levels of the game:**
 
+[The Code](MTEC2280/Game_Project.py)
+
 1. Level 1: Explore the hole that you have fallen in. You get three choices to explore.
 
 **Issues that came up:**
