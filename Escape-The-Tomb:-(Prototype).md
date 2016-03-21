@@ -7,4 +7,6 @@ places where there was supposed to be an "==" instead there was a "=". So we had
 
 * The answer's are pretty case sensitive and may have some spacing in which we have to change again.
 
-*
+* Also while working in the programing, sometimes it doesn't let us use indentations. For example; While trying to use the if or else statements, there is supposed to be an indentation in the line under that statement. It sometimes doesn't take it. Or it says it wasn't declared.
+
+* 
