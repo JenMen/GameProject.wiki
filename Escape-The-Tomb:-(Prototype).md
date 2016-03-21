@@ -1,6 +1,6 @@
 **First 3 levels of the game:**
 
-**[The Code]**(https://github.com/JenMen/GameProject/blob/master/Game_Project.py)
+**[The Code](https://github.com/JenMen/GameProject/blob/master/Game_Project.py)**
 
 1. Level 1: Explore the hole that you have fallen in. You get three choices to explore.
 
