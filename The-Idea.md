@@ -16,3 +16,10 @@ Escape the Tomb:
    * D. Fourth Tomb there is a puzzle that will move the boulder when it's solved. 
    * E. Fifth Tomb there will be a hole in the ceiling that shows light. Find a way to go up, (find a ladder, elevator, ally's, rope.
 4. You may find extra items along the way that may help. (moldy potato, Rope, torches, sword.)
+
+4_18_16
+
+5. Use the LCD screen as an item display.
+6. Fourth Tomb will be answering which color, shape, and which tomb gem is in, the First Tomb.
+7. Every time you enter a tomb there would be a gem etched into stone.
+8. Luck game with choosing paths. Two slides with 50/50 chance of survival.
