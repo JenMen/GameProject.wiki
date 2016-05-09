@@ -24,3 +24,8 @@ Escape the Tomb:
 7. Every time you enter a tomb there would be a gem etched into stone.
 8. Luck game with choosing paths. Two slides with 50/50 chance of survival.
 9. The Puzzle can be a simon says mini game. Like a memory game.
+
+5_09_16 
+
+-Fourth Tomb will be simon says
+-Fifth Tomb will be gem guessing game
