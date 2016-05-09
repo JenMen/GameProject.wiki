@@ -6,3 +6,14 @@ Experiment modes in Arduino
 Bring a luck game early on
 
 Figure LCD connection
+
+5/9/2016
+
+Things To Do:
+* Add the potentiometer
+* 
+
+
+
+
+
