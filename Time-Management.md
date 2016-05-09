@@ -5,3 +5,4 @@ Post new game
 Experiment modes in Arduino
 Bring a luck game early on
 
+Figure LCD connection
