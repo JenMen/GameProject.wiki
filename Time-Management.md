@@ -15,7 +15,8 @@ Things To Do:
 * Make the LCD screen display the inventory
 * Add the Gem Guessing game in the last level to beat the game
 
-5/11/216
+5/11/2016
+
 Things we've done:
 * Added the Simon says game
 * Completed the level ideas.
