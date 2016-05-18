@@ -34,3 +34,6 @@ Escape the Tomb:
 
 1. Things we did:
 *  Tested out python to arduino code on an LED.
+
+2. Things to do next:
+*  Make the sound work for when the player finds and object and when he loses and when he encounters the mummy.
