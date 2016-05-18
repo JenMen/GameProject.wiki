@@ -29,3 +29,8 @@ Escape the Tomb:
 
 -Fourth Tomb will be simon says
 -Fifth Tomb will be gem guessing game
+
+5_18_16
+
+1. Things we did:
+*  Tested out python to arduino code on an LED.
