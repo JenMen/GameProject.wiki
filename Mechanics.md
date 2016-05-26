@@ -1,0 +1,1 @@
+The game relies the player for input on computer and arduino. The game is mostly text adventure. The player must solve puzzles to get to each room. For Tomb 4 and 5 they are mini games. Tomb 4 is a Simon Says game while Tomb 5 is a memory game where the player must recall the gem lit by the arduino while in Tomb 5.
